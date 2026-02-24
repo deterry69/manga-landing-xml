@@ -1,18 +1,18 @@
-https://deterry69.github.io/manga-landing-xml/
+# 📚 Popular Manga
 
-# 📚 Mangas Populares
+Small website where I show information about some of the most popular manga at the moment.
 
-Pequeña página web donde muestro información sobre algunos de los mangas más populares del momento.
+🔗 Live demo: https://deterry69.github.io/manga-landing-xml/
 
-## 🚀 Posibles mejoras futuras
+## 🚀 Possible Future Improvements
 
-- Añadir más mangas
-- Hacer la página responsive para móviles
-- Añadir animaciones con CSS
-- Añadir JavaScript para hacerlo más dinámico
-- Conectar con una API de mangas
+- Add more manga
+- Make the page responsive for mobile devices
+- Add CSS animations
+- Add JavaScript to make it more dynamic
+- Connect to a manga API
 
-## 🛠️ Tecnologías usadas
+## 🛠️ Technologies Used
 
 - HTML5  
 - CSS3  
